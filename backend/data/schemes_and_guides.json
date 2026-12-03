@@ -1,0 +1,58 @@
+[
+  {
+    "id": "pm_kisan",
+    "title": "PM-KISAN Samman Nidhi Yojana",
+    "source_name": "PM-KISAN Official Guidelines",
+    "category": "central_scheme",
+    "content": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) provides ₹6,000 per year as direct income support to all eligible landholding farmer families across India. The amount is transferred directly into the farmer's Aadhaar-seeded bank account via Direct Benefit Transfer (DBT) in 3 equal instalments of ₹2,000 every 4 months. Mandatory requirements: farmers must complete e-KYC (via OTP on pmkisan.gov.in, facial authentication on the PM-KISAN mobile app, or biometric authentication at a Common Service Centre / CSC), complete land seeding verification with their state revenue/agriculture office, and link Aadhaar with NPCI-enabled DBT bank account. Institutional landholders, constitutional post holders, serving/retired government officers (excluding Group D/MTS), and income-tax payers in the previous assessment year are excluded. Farmers can check beneficiary status and instalment updates at pmkisan.gov.in or call the PM-KISAN helpline 155261 / 011-24300606."
+  },
+  {
+    "id": "pmfby",
+    "title": "Pradhan Mantri Fasal Bima Yojana (PMFBY) Crop Insurance",
+    "source_name": "PMFBY Official Guidelines",
+    "category": "central_scheme",
+    "content": "Pradhan Mantri Fasal Bima Yojana (PMFBY) provides comprehensive crop insurance against non-preventable natural risks from pre-sowing to post-harvest stages, including drought, flood, unseasonal rain, hailstorm, cyclone, landslides, pests, and diseases. Maximum farmer premium share is capped at 2% of the sum insured for Kharif food and oilseed crops, 1.5% for Rabi food and oilseed crops, and 5% for annual commercial and horticultural crops (such as tomato, onion, and potato); the remaining actuarial premium is subsidized jointly by the Central and State Governments. Post-harvest losses due to cyclonic or unseasonal rain are covered for up to 14 days after harvesting for crops kept in cut-and-spread condition in the field. In case of localized calamities (hailstorm, landslide, inundation), farmers must report crop loss within 72 hours via the Crop Insurance Mobile App, Krishi Rakshak Portal/helpline 14447, nearest bank branch, or local agriculture officer. Both loanee and non-loanee farmers (including tenant/sharecropper farmers as per state rules) can enrol before the seasonal cut-off date on pmfby.gov.in or at CSCs."
+  },
+  {
+    "id": "kcc_loan",
+    "title": "Kisan Credit Card (KCC) & Interest Subvention Scheme",
+    "source_name": "KCC & Modified Interest Subvention Scheme Guidelines",
+    "category": "central_scheme",
+    "content": "The Kisan Credit Card (KCC) provides timely and adequate short-term credit to farmers for cultivation expenses, post-harvest handling, produce marketing, consumption needs, and allied activities such as dairy, poultry, and fisheries. Under the Modified Interest Subvention Scheme (MISS), short-term crop loans up to ₹3,00,000 are offered at a subsidized interest rate of 7% per annum. Farmers who repay their loan promptly within the due date receive an additional 3% Prompt Repayment Incentive (PRI), reducing the effective interest rate to just 4% per annum. KCC loans up to ₹1,60,000 (₹2,00,000 as revised RBI collateral-free threshold where applicable) do not require collateral security. A KCC card is typically valid for 5 years with annual limit renewal. Farmers can apply through Cooperative Banks, Regional Rural Banks (RRBs), or Public/Private Sector Commercial Banks with Aadhaar, land records (RTC/Pahani), and passport-size photos."
+  },
+  {
+    "id": "karnataka_krishi_bhagya",
+    "title": "Karnataka Krishi Bhagya Scheme (Dryland Farm Pond & Micro-Irrigation)",
+    "source_name": "Karnataka Agriculture Department Schemes",
+    "category": "state_scheme",
+    "content": "Krishi Bhagya is a flagship Karnataka state government scheme aimed at improving rainfed dryland agriculture through rainwater harvesting and soil-moisture conservation. It provides financial subsidies to farmers for constructing farm ponds (Krishi Honda) with polythene sheet lining to prevent seepage, diesel or solar pump sets to lift harvested water, and micro-irrigation units (drip/sprinkler systems) for protective irrigation during dry spells. Shade-net houses or polyhouses for high-value horticulture crops are also supported under eligible packages. General category farmers typically receive 80% subsidy and SC/ST farmers receive up to 90% subsidy on major components like Krishi Honda and polythene lining as per Karnataka Agriculture Department norms. Farmers in Karnataka can apply through the nearest Raitha Samparka Kendra (RSK) or via the Fruits/K-Kisan portal with RTC (Pahani), Aadhaar, and bank details."
+  },
+  {
+    "id": "karnataka_raitha_vidya_nidhi",
+    "title": "Karnataka Mukhyamantri Raitha Vidya Nidhi Scholarship",
+    "source_name": "Karnataka Agriculture Department Schemes",
+    "category": "state_scheme",
+    "content": "Raitha Vidya Nidhi is a Karnataka state welfare scheme providing annual educational scholarships to children of registered farmers (landholding cultivators and agricultural labourers with FRUITS ID) pursuing higher education after Class 10. Annual scholarship amounts range from ₹2,500 to ₹11,000 depending on the course and gender: typically ₹2,500 (boys) / ₹3,000 (girls) for PUC/ITI/Diploma, ₹5,000 / ₹5,500 for general degree courses (BA/BSc/BCom), ₹7,500 / ₹8,000 for LLB/Paramedical/Nursing, and ₹10,000 / ₹11,000 for professional courses (BE/BTech/MBBS) and Post-Graduation. The scholarship is credited directly to the student's Aadhaar-linked bank account through DBT via the State Scholarship Portal (SSP). Applicants need the parent's FRUITS Farmer ID (FID), student Aadhaar, and college enrolment details."
+  },
+  {
+    "id": "tomato_sowing_spraying",
+    "title": "Tomato Sowing, Transplanting & Rain-Safe Spraying Guide",
+    "source_name": "UAS Bengaluru & IIHR Tomato Crop Advisory",
+    "category": "crop_guide",
+    "content": "For Tomato cultivation in Karnataka (Kolar/Bangarapet/Bengaluru/Mysuru belt): sow healthy treated seeds in raised nursery beds or pro-trays and transplant 25–30 day old seedlings at 60 cm x 45 cm spacing. Provide bamboo staking and drip irrigation to reduce foliar fungal diseases such as early blight and late blight. Rain-safe spraying rules: NEVER spray pesticides, fungicides, or foliar nutrients if rain is expected within 4 to 6 hours or if wind speed exceeds 15 km/h, as rain washes away chemicals and wind causes spray drift. Always spray during calm early morning hours (6:00 AM to 9:00 AM) or late afternoon (4:00 PM to 6:00 PM) when temperature is moderate and bees/pollinators are less active."
+  },
+  {
+    "id": "paddy_sowing_spraying",
+    "title": "Paddy Sowing, Transplanting & Spraying Window Guide",
+    "source_name": "UAS Bengaluru & Raichur Paddy Package of Practices",
+    "category": "crop_guide",
+    "content": "For Paddy (rice) cultivation: Kharif nursery sowing is typically done in June–July and summer paddy in January, with transplanting of 20–25 day old seedlings at 20 cm x 15 cm spacing. Maintain 2–3 cm shallow standing water during active tillering and adopt Alternate Wetting and Drying (AWD) to save water and strengthen roots. Before top-dressing urea or spraying for stem borer, leaf folder, or blast, drain excess water if heavy rain is forecast. Rain-safe spraying rules: only spray when the 6-hour rain probability is below 30% and wind speed is under 15 km/h; avoid midday heat (11 AM to 3 PM) and ensure at least 4–6 dry hours after spraying for effective absorption."
+  },
+  {
+    "id": "ragi_sowing_spraying",
+    "title": "Ragi (Finger Millet) Sowing & Spraying Guide",
+    "source_name": "UAS Bengaluru Dryland Ragi Advisory",
+    "category": "crop_guide",
+    "content": "For Ragi (Finger Millet) in southern Karnataka drylands: optimal Kharif sowing window is June to early August immediately after soaking monsoon rains, using line sowing at 22.5–30 cm row spacing or transplanting 21-day seedlings in irrigated/protective-irrigation plots. Intercropping 8 rows of Ragi with 2 rows of Tur (Red Gram) improves farm resilience and income. Monitor for neck and finger blast during humid cloudy weather after flowering. Rain-safe spraying rules: check local weather before spraying bio-fungicides or recommended sprays—avoid spraying when rain probability is high (>= 40%) or wind speed exceeds 15 km/h. Spray in the cool morning window (6:00 AM to 9:00 AM) or evening (4:00 PM to 6:00 PM) with a minimum 4-hour dry period afterward."
+  }
+]
